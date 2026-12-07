@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DisasterAlert — Emergency Advisories, Helplines & Relief Shelters</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">🚨 <span>Disaster<strong>Alert</strong></span></a>
+      <nav class="nav-links">
+        <a href="#alerts">Active Alerts</a>
+        <a href="#shelters">Relief Shelters</a>
+        <a href="#helplines">Emergency Contacts</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="alerts" class="alert-hero">
+      <div class="alert-top">
+        <span class="badge-live">● LIVE REGIONAL ADVISORY</span>
+        <span>Updated: Just Now • Pune &amp; Western Ghats District</span>
+      </div>
+      <h1>Heavy Monsoon Rainfall &amp; Urban Waterlogging Warning</h1>
+      <p>IMD Orange Alert in effect for low-lying riverbank zones. Avoid non-essential travel near Mutha river bridges and keep emergency kits ready.</p>
+    </section>
+
+    <section class="workspace-grid">
+      <div id="shelters" class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Nearby Emergency Relief Shelters</h2>
+            <p class="sub">Verified civic schools and community halls open for immediate evacuation.</p>
+          </div>
+          <select id="zone-filter">
+            <option value="all">All Zones</option>
+            <option value="Central">Central Zone</option>
+            <option value="West">West Zone</option>
+            <option value="East">East Zone</option>
+          </select>
+        </div>
+
+        <div class="shelter-list" id="shelter-list"></div>
+      </div>
+
+      <aside id="helplines" class="panel">
+        <h2>24/7 Emergency Helplines</h2>
+        <p class="sub" style="margin-bottom:14px;">Tap any helpline number for immediate response.</p>
+
+        <div class="helpline-list">
+          <div class="help-card"><span>National Emergency</span><strong>112</strong></div>
+          <div class="help-card"><span>Disaster Management (NDMA)</span><strong>1078</strong></div>
+          <div class="help-card"><span>Ambulance &amp; Medical</span><strong>108</strong></div>
+          <div class="help-card"><span>Fire &amp; Rescue Brigade</span><strong>101</strong></div>
+          <div class="help-card"><span>Flood Control Room</span><strong>020-25501269</strong></div>
+        </div>
+
+        <div class="kit-box">
+          <h4>Go-Bag Checklist</h4>
+          <ul>
+            <li>Drinking water (3L) &amp; dry snacks</li>
+            <li>Torch, power bank &amp; whistle</li>
+            <li>First-aid medicines &amp; ID copies</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><p>DisasterAlert &bull; Public Emergency Alerts &amp; Relief Shelter Directory</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
